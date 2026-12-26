@@ -202,3 +202,38 @@ h2.section-title { font-weight: normal; }
 html { scroll-behavior: smooth; }
 #contact { scroll-margin-top: 24px; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+/* ---- Under work notice ---- */
+.under-work {
+  min-height: 100svh;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  box-sizing: border-box;
+}
+.status-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+  padding: 5px 12px;
+  font-size: .8rem;
+  text-transform: uppercase;
+  letter-spacing: .08em;
+  border: 1px solid #000000;
+  box-shadow: 2px 2px 0 #000000;
+}
+.status-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--accent);
+  animation: status-pulse 1.8s ease-in-out infinite;
+}
+@keyframes status-pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: .25; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .status-dot { animation: none; }
+}
