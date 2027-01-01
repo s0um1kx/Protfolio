@@ -309,40 +309,47 @@ html { scroll-behavior: smooth; }
   -webkit-user-drag: none;
 }
 
-.marquee-footer {
-  grid-row: 3;
-  align-self: end;
+.site-nav {
+  grid-row: 1;
+  align-self: start;
   justify-self: center;
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
   align-items: center;
-  gap: 12px 22px;
-  padding: 20px 24px max(24px, env(safe-area-inset-bottom));
+  gap: 10px 22px;
+  padding: max(22px, env(safe-area-inset-top)) 20px 12px;
   font-size: 0.8rem;
   letter-spacing: 0.06em;
   text-transform: lowercase;
 }
 
-.marquee-footer a,
-.marquee-footer a:visited {
+.site-nav a,
+.site-nav a:visited {
   color: #555555;
   text-decoration: none;
   text-underline-offset: 4px;
   transition: color 0.18s ease;
 }
 
-.marquee-footer a:hover {
+.site-nav a:hover {
   color: var(--accent);
   text-decoration: underline;
 }
 
-.marquee-footer a:focus-visible,
+.site-nav a:focus-visible,
 .receipt-toggle:focus-visible,
 .receipt-close:focus-visible {
   color: var(--accent);
   outline: 2px solid var(--accent);
   outline-offset: 4px;
+}
+
+@media (max-width: 480px) {
+  .site-nav {
+    gap: 10px 14px;
+    padding-inline: 14px;
+  }
 }
 
 .receipt-toggle {
@@ -601,8 +608,8 @@ html { scroll-behavior: smooth; }
   .receipt {
     animation: none;
   }
-  .marquee-footer a,
-  .marquee-footer a:visited,
+  .site-nav a,
+  .site-nav a:visited,
   .receipt-toggle,
   .receipt-close {
     transition: none;
