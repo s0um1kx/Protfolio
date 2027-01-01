@@ -1,1 +1,19 @@
-This site is currently under work.
+# Soumik Mondal
+
+> Personal portfolio of Soumik Mondal (asksoumik), a CSE student in India building AI products. Currently under work.
+
+## Summary
+
+- Role: CSE student, India
+- Focus: AI products (Python, JS, interfaces)
+- Shipped: Aira (voice AI), Id-qr-kit, HH Goa Id Builder, Retro Console
+- In progress: [Inkari](https://inkari.fromscratch.workers.dev/) (handwriting to font), portfolio redesign
+
+## Links
+
+- [Site](https://soumikmondal.vercel.app/)
+- [Markdown](https://soumikmondal.vercel.app/index.md)
+- [GitHub](https://github.com/s0um1kx)
+- [LinkedIn](https://www.linkedin.com/in/asksoumik/)
+- [X](https://x.com/asksoumik)
+- [Email](mailto:soumik.workmail@gmail.com)
