@@ -4,10 +4,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Soumik Mondal | Under work</title>
-  <meta name="description" content="Soumik Mondal's portfolio, currently under work.">
+  <meta name="description" content="Soumik Mondal (asksoumik) is a CSE student in India building AI products. Portfolio currently under work.">
   <meta name="theme-color" content="#ffffff">
   <meta property="og:title" content="Soumik Mondal | Under work">
-  <meta property="og:description" content="Soumik Mondal's portfolio, currently under work.">
+  <meta property="og:description" content="Soumik Mondal (asksoumik) is a CSE student in India building AI products. Portfolio currently under work.">
 
   <link rel="icon" type="image/x-icon" href="/favicons/favicon.ico">
   <link rel="icon" type="image/png" sizes="32x32" href="/favicons/favicon-32x32.png">
@@ -60,7 +60,63 @@
     <footer class="marquee-footer">
       <a href="mailto:soumik.workmail@gmail.com">email</a>
       <a href="https://github.com/s0um1kx">github</a>
+      <a rel="me" href="https://www.linkedin.com/in/asksoumik/">linkedin</a>
+      <a rel="me" href="https://x.com/asksoumik">x</a>
+      <button id="receipt-toggle" class="receipt-toggle" type="button" aria-expanded="false" aria-controls="receipt-modal">receipt</button>
     </footer>
   </main>
+
+  <div id="receipt-modal" class="receipt-backdrop" hidden>
+    <article class="receipt" role="dialog" aria-modal="true" aria-labelledby="receipt-title">
+      <header class="receipt-head">
+        <p id="receipt-title" class="receipt-brand">Soumik Mondal</p>
+        <p class="receipt-sub">asksoumik &middot; india</p>
+      </header>
+
+      <div class="receipt-stamp-wrap">
+        <img class="receipt-photo" src="/assets/pose-2.webp" width="98" height="300" alt="Soumik Mondal" decoding="async">
+        <span class="receipt-stamp">under work</span>
+      </div>
+
+      <dl class="receipt-rows">
+        <div><dt>order</dt><dd>#2027-01</dd></div>
+        <div><dt>role</dt><dd>cse student</dd></div>
+        <div><dt>focus</dt><dd>ai products</dd></div>
+        <div><dt>stack</dt><dd>py / js / ui</dd></div>
+      </dl>
+
+      <hr class="receipt-rule">
+
+      <p class="receipt-group-title">shipped</p>
+      <dl class="receipt-rows">
+        <div><dt>1x aira</dt><dd>voice ai</dd></div>
+        <div><dt>1x id-qr-kit</dt><dd>library</dd></div>
+        <div><dt>1x hh goa id</dt><dd>builder</dd></div>
+        <div><dt>1x retro console</dt><dd>browser</dd></div>
+      </dl>
+
+      <hr class="receipt-rule">
+
+      <p class="receipt-group-title">in progress</p>
+      <dl class="receipt-rows">
+        <div><dt>1x inkari</dt><dd>hw &rarr; font</dd></div>
+        <div><dt>1x portfolio</dt><dd>loading</dd></div>
+      </dl>
+
+      <hr class="receipt-rule">
+
+      <dl class="receipt-rows receipt-totals">
+        <div><dt>cha</dt><dd>mandatory</dd></div>
+        <div><dt>eta</dt><dd>soon</dd></div>
+      </dl>
+
+      <div class="receipt-barcode" aria-hidden="true"></div>
+      <p class="receipt-url">soumikmondal.vercel.app</p>
+
+      <button id="receipt-close" class="receipt-close" type="button">close</button>
+    </article>
+  </div>
+
+  <script src="/assets/receipt.js" defer></script>
 </body>
 </html>
