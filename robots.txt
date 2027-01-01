@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://soumikmondal.vercel.app/sitemap.xml
+Sitemap: https://asksoumik.vercel.app/sitemap.xml

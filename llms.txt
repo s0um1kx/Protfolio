@@ -11,8 +11,8 @@
 
 ## Links
 
-- [Site](https://soumikmondal.vercel.app/)
-- [Markdown](https://soumikmondal.vercel.app/index.md)
+- [Site](https://asksoumik.vercel.app/)
+- [Markdown](https://asksoumik.vercel.app/index.md)
 - [GitHub](https://github.com/s0um1kx)
 - [LinkedIn](https://www.linkedin.com/in/asksoumik/)
 - [X](https://x.com/asksoumik)
